@@ -19,15 +19,15 @@ There are a whole bunch of different ways this can be done, and lots of examples
 
 **For a strict, single-value enum with labels:**
 
-`   "enumField": {`
-      `"type": "string",`
-      `"enum" : ["foo","bar","baz"],`
-      `"labels" : {`
-        `"foo" : "This is foo",`
-        `"bar" : "This is bar",`
-        `"baz" : "This is baz"`
-      `}`
-    `}`
+``   "enumField": {
+      "type": "string",
+      "enum" : ["foo","bar","baz"],
+      "labels" : {
+        "foo" : "This is foo",
+        "bar" : "This is bar",
+        "baz" : "This is baz"
+      }
+    }``
 
 Features: 
  - Degrades gracefully to value input (no label) in existing UIs
