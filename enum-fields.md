@@ -19,7 +19,7 @@ There are a whole bunch of different ways this can be done, and lots of examples
 
 **For a strict, single-value enum with labels:**
 
-`   "enumField": {
+`    "enumField": {
       "type": "string",
       "enum" : ["foo","bar","baz"],
       "labels" : {
