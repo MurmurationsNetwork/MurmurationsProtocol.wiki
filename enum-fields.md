@@ -19,7 +19,7 @@ There are a whole bunch of different ways this can be done, and lots of examples
 
 **For a strict, single-value enum with labels:**
 
-`     "enumField": {
+     "enumField": {
        "type": "string",
        "enum" : ["foo","bar","baz"],
        "labels" : {
@@ -28,7 +28,6 @@ There are a whole bunch of different ways this can be done, and lots of examples
          "baz" : "This is baz"
        }
       }
-`
 
 Features: 
  - Degrades gracefully to value input (no label) in existing UIs
@@ -37,22 +36,22 @@ Features:
 
 **For a strict enum that accepts multiple values**
 
-`    "multiEnumField":{`
-      `"type": "array",`
-      `"items": {`
-         `"type": "string",`
-         `"enum": [`
-             `"foo",`
-             `"bar",`
-             `"baz"`
-          `],`
-         `"labels":{`
-           `"foo" : "Fooish",`
-           `"bar" : "Baresque",`
-           `"baz" : "Bazian",`
-        `}              `
-      `}`
-    `}`
+    "multiEnumField":{
+      "type": "array",
+      "items": {
+        "type": "string"
+         "enum": [
+             "foo",
+             "bar",
+             "baz"
+          ],
+         "labels":{
+           "foo" : "Fooish",
+           "bar" : "Baresque",
+           "baz" : "Bazian",
+        }              
+      }
+    }
   
 Features: 
  - Degrades relatively gracefully to array input (no label) in existing UIs
