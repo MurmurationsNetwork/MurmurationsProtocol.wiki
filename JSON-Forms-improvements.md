@@ -16,4 +16,4 @@ This second view should be the default, and the cryptic error indicator should b
 
 JSON Forms should recognize lists of labels mapped to enum fields and display those labels in place of the enum values in the drop-down lists.
 
-See [this page](../enum-fields) for more details.
+See [this page](./enum-fields) for more details.
