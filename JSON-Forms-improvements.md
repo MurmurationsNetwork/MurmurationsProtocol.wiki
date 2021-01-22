@@ -1,6 +1,6 @@
 Here's a list of things that can be improved in JSON Forms to make the user experience better:
 
-#### Multi-select inputs in open state
+### Multi-select inputs in open state
 
 The default view of a multi-select input is closed, and if it is a required field you see a cryptic error indicator.
 
