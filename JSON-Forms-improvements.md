@@ -4,10 +4,10 @@ Here's a list of things that can be improved in JSON Forms to make the user expe
 
 The default view of a multi-select input is closed, and if it is a required field you see a cryptic error indicator.
 
-https://user-images.githubusercontent.com/32190662/105468425-460ce780-5c97-11eb-9bc0-75264e14229f.png
+![Default state](https://user-images.githubusercontent.com/32190662/105468425-460ce780-5c97-11eb-9bc0-75264e14229f.png)
 
 You have to click on the addition icon to see the input fields.
 
-https://user-images.githubusercontent.com/32190662/105468499-56bd5d80-5c97-11eb-9583-00f22e939f53.png
+![Improved state](https://user-images.githubusercontent.com/32190662/105468499-56bd5d80-5c97-11eb-9583-00f22e939f53.png)
 
 This second view should be the default, and the cryptic error indicator should be removed.
