@@ -1,4 +1,4 @@
-The following cURL commands can be run on the command line to post profiles directly to the [Murmurations Index](https://github.com/MurmurationsNetwork/MurmurationsProtocol/wiki#the-murmurations-index)
+The following cURL commands can be run on the command line to post a [Murmurations profile](https://github.com/MurmurationsNetwork/MurmurationsProtocol/wiki#murmurations-profile) directly to the [Murmurations Index](https://github.com/MurmurationsNetwork/MurmurationsProtocol/wiki#the-murmurations-index)
 
 See the [Murmurations Index API docs on SwaggerHub](https://app.swaggerhub.com/apis-docs/MurmurationsNetwork/IndexAPI/1.0)
 
