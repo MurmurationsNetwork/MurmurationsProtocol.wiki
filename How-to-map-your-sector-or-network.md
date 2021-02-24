@@ -1,11 +1,17 @@
 This doc assumes a basic understanding of the [common terms](https://github.com/MurmurationsNetwork/MurmurationsProtocol/wiki) we use when working with Murmurations.
 
 **1. Create your schema**
-> 1. Decide what data you want to collect - i.e. which fields you require
-> 1. Copy the format of the [Demo schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary/blob/master/schemas/demo-v1.json) adding your fields and removing any you don’t need
-> 1. Name and save your schema
-> 1. [Test your schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary#testing-your-schema)
-> 1. [Upload it to the schema library](https://github.com/MurmurationsNetwork/MurmurationsLibrary#adding-your-schema-to-the-library) 
+* Decide what data you want to collect - i.e. which fields you require
+* Copy the format of the [Murmurations Map schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary/blob/master/schemas/murmurations_map-v1.json) and name and save your schema as a .json file
+* Add new fields by referencing existing fields in the Library, for example:
+```
+"name": {
+      "$ref": "../fields/name-v1.json"
+    }
+```
+* Or write new fields directly into your schema. You can see the format of other field types in the [field library](https://github.com/MurmurationsNetwork/MurmurationsLibrary/tree/master/fields) and the [Complementary Currency schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary/blob/master/schemas/complementary_currencies-v1.json)
+* [Test your schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary#testing-your-schema)
+* [Upload it to the schema library](https://github.com/MurmurationsNetwork/MurmurationsLibrary#adding-your-schema-to-the-library) 
 
 **2. Create a test profile using your new Schema**
 > 1. Visit the [Mururations Profile generator](https://mpg.murmurations.tech)
