@@ -8,16 +8,18 @@ You will see a screen like this indicating that the empty schema is giving error
 
 ![](https://murmurations.network/wp-content/uploads/2021/02/Screenshot-2021-02-24-at-21.01.33.png)
 
-2. Paste the example profile (JSON object) into the "Input JSON" text area on the right.
+2. Paste the example profile (JSON object) below into the "Input JSON" text area on the right.
 
-`{`
-`"name": "Just testing",`
-`"url": "https://test.com",`
-`"linked_schemas": [`
-`"complementary_currencies-v1" `
-`]`
-`}`
-
+```
+{
+	"name": "Just testing",
+    "url": "https://test.com",
+    "area_served": "national",
+    "linked_schemas": [
+      "complementary_currencies-v1" 
+      ]
+}
+```
 You should see the profile validates against the schema, like below:
 
 ![](https://murmurations.network/wp-content/uploads/2021/02/Screenshot-2021-02-24-at-21.08.26.png)
