@@ -15,8 +15,8 @@ When you create a pull request for a new schema we will merge it into the stagin
 * Select your schema in the list, click next
 * Fill in the required fields, click next
 * Post your Profile to the staging Index (by either hosting it yourself and entering its URL, or hosting it on the staging MPG) 
-* Visit the https://test-aggregator.murmurations.network and select your schema to see your test profile on the map / in the directory
-If it all looks good let us know and we merge your schema into the master branch of the Library.
+* Visit the https://test-aggregator.murmurations.network and select your schema to see your test profile on the map / in the directory.
+* If it all looks good let us know and we will merge your schema into the master branch of the Library.
 
 **3. Query the Index for your test profile and plot it on your map**
 
