@@ -4,7 +4,7 @@ See the [Murmurations Index API docs on SwaggerHub](https://app.swaggerhub.com/a
 
 Here's the POST command to submit a profile:
 
-`curl --header "Content-Type: application/json" --data '{"profile_url": "https://ic3.dev/test1.json"}' https://index.murmurations.tech/v1/nodes`
+`curl --header "Content-Type: application/json" --data '{"profile_url": "https://ic3.dev/test1.json"}' https://index.murmurations.network/v1/nodes`
 
 Obviously the profile URL has to be changed to the real URL of your profile.
 
@@ -14,7 +14,7 @@ The index responds with a node_id, like this:
 
 Then you can check the status of your submission after a few seconds to see if the post was successful using:
 
-`curl --header "Accept: application/json" https://index.murmurations.tech/v1/nodes/b5a460ea98afe644357be3dd47751d2114a17957ddeb985c7acf9ba12e6ab74f`
+`curl --header "Accept: application/json" https://index.murmurations.networrk/v1/nodes/b5a460ea98afe644357be3dd47751d2114a17957ddeb985c7acf9ba12e6ab74f`
 
 If the post is successful you will get this response:
 
