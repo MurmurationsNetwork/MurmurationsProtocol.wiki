@@ -4,6 +4,7 @@ This doc assumes a basic understanding of the [common terms](https://github.com/
 * Decide what data you want to collect - i.e. which fields you require
 * Follow the steps outlined in the [Murmurations Library readme](https://github.com/MurmurationsNetwork/MurmurationsLibrary) to:
 * [Create your schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary#creating-a-schema)
+  * See also [details on how to write the metadata section](https://github.com/MurmurationsNetwork/MurmurationsProtocol/wiki/Adding-metadata-to-your-schema)
 * [Test your schema](https://github.com/MurmurationsNetwork/MurmurationsLibrary#testing-your-schema)
 * [Upload your schema to the library](https://github.com/MurmurationsNetwork/MurmurationsLibrary#adding-your-schema-to-the-library) 
 
